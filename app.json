@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Warung Digital",
+    "slug": "warung-digital",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF7ED"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.warungdigital",
+      "versionCode": 2,
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Warung Digital butuh akses ke galeri foto kamu untuk memilih foto produk dan foto profil."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7ad202e0-c0ea-48e2-a694-b7309d1ebe99"
+      }
+    }
+  }
+}
