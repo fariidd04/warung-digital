@@ -4,6 +4,7 @@
 ![Expo](https://img.shields.io/badge/Expo_SDK_54-000020?style=flat&logo=expo&logoColor=white)
 ![React Navigation](https://img.shields.io/badge/React_Navigation-v7-6E56CF?style=flat)
 ![AsyncStorage](https://img.shields.io/badge/AsyncStorage-Local_Persistence-00b894)
+![Download APK](https://img.shields.io/badge/Download-APK-success?style=flat&logo=android)
 
 > Warung Digital adalah aplikasi kasir & katalog produk sederhana untuk pemilik warung/UMKM. Pemilik warung dapat mengelola katalog produk lengkap dengan foto, kategori, dan deskripsi, mencatat penjualan lewat keranjang belanja, dan melihat riwayat transaksi — semua tersimpan secara lokal di perangkat.
 
@@ -166,7 +167,7 @@ WarungDigital/
 
 ## 📦 Download APK
 
-[Download APK terbaru](https://expo.dev/accounts/fariid.dd/projects/warung-digital/builds/6173aaac-02f7-4276-8b6f-c46dc2613b66)
+[Download APK terbaru](https://github.com/fariidd04/warung-digital/releases/latest)
 
 Build dengan:
 ```bash
