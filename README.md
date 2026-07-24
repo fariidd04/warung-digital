@@ -183,6 +183,11 @@ eas build --platform android --profile preview
 
 ## 👤 Developer
 
-**Muhammad Faried Permana** | 243303621239 | 4 Pagi A
-Universitas Prima Indonesia — Prodi Sistem Informasi
+**Muhammad Faried Permana**  
+NIM: 243303621239  
+Kelas: 4 Pagi A  
+
+Universitas Prima Indonesia  
+Prodi Sistem Informasi  
+
 Mata Kuliah: Pemrograman Mobile (TI-MOBILE-01)
